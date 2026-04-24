@@ -1,3 +1,7 @@
+![Status](https://img.shields.io/badge/Status-Live-success)
+![Security](https://img.shields.io/badge/Security-Enabled-green)
+![Flask](https://img.shields.io/badge/Flask-App-black)
+![Python](https://img.shields.io/badge/Python-3.10-blue)
 # 🎾 PlayPadel Demo
 
 🚀 Live Demo: https://playpadel.ddns.net
