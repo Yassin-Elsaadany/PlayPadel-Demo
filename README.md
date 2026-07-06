@@ -4,7 +4,7 @@
 ![Python](https://img.shields.io/badge/Python-3.10-blue)
 # 🎾 PlayPadel Demo
 
-🚀 Live Demo: https://playpadel.ddns.net
+
 
 PlayPadel is a secure e-commerce web application for padel products.
 
